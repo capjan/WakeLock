@@ -8,10 +8,13 @@
 [![Linux](https://img.shields.io/nuget/v/Capjan.WakeLock.Linux?label=Linux)](https://www.nuget.org/packages/Capjan.WakeLock.Linux)
 [![.NET 10](https://img.shields.io/badge/.NET-10-512BD4)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0)
 
-Cross-platform .NET wake lock libraries for preventing system sleep and, optionally, display sleep.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/wakelock-use-case-doodle-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/wakelock-use-case-doodle.jpg">
+  <img src="assets/wakelock-use-case-doodle.jpg" alt="WakeLock use-case doodle">
+</picture>
 
-![WakeLock Use Case (AI Generated)](./assets/wakelock-use-case-doodle.jpg)  
-AI Generated: WakeLock Use Case Doodle
+Cross-platform .NET wake lock libraries for preventing system sleep and, optionally, display sleep.
 
 ## Examples
 
