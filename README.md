@@ -106,7 +106,7 @@ Run:
 wakelock
 ```
 
-Add --help to see all options.
+Use `wakelock --display` to keep the screen on as well. Press a key to release the lock. Run `wakelock --help` for all options.
 
 </details>
 
